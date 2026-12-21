@@ -1,0 +1,30 @@
+{
+  "image": "examples\\b01_0002.jpg",
+  "mode": "finetuned",
+  "score_thr": 0.5,
+  "detections": [
+    {
+      "label": "person",
+      "score": 0.9988,
+      "box": [
+        405.8,
+        439.7,
+        1114.5,
+        1669.8
+      ]
+    },
+    {
+      "label": "backpack",
+      "score": 0.7736,
+      "box": [
+        796.7,
+        625.3,
+        1074.3,
+        841.3
+      ]
+    }
+  ],
+  "mask_area_ratio": 0.1913,
+  "width": 1200,
+  "height": 1800
+}

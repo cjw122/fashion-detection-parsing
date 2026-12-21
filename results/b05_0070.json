@@ -1,0 +1,30 @@
+{
+  "image": "examples\\b05_0070.jpg",
+  "mode": "finetuned",
+  "score_thr": 0.5,
+  "detections": [
+    {
+      "label": "person",
+      "score": 0.9996,
+      "box": [
+        422.4,
+        178.7,
+        774.2,
+        868.3
+      ]
+    },
+    {
+      "label": "umbrella",
+      "score": 0.9962,
+      "box": [
+        641.5,
+        13.7,
+        1034.4,
+        644.7
+      ]
+    }
+  ],
+  "mask_area_ratio": 0.1406,
+  "width": 1200,
+  "height": 871
+}

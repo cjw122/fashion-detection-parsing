@@ -1,0 +1,50 @@
+{
+  "image": "examples\\b01_0299.jpg",
+  "mode": "finetuned",
+  "score_thr": 0.5,
+  "detections": [
+    {
+      "label": "person",
+      "score": 0.9993,
+      "box": [
+        362.9,
+        431.3,
+        920.2,
+        1634.0
+      ]
+    },
+    {
+      "label": "handbag",
+      "score": 0.9988,
+      "box": [
+        764.5,
+        1092.3,
+        943.0,
+        1303.4
+      ]
+    },
+    {
+      "label": "handbag",
+      "score": 0.7638,
+      "box": [
+        727.9,
+        652.3,
+        926.2,
+        1327.8
+      ]
+    },
+    {
+      "label": "person",
+      "score": 0.5261,
+      "box": [
+        525.5,
+        422.3,
+        892.7,
+        1319.3
+      ]
+    }
+  ],
+  "mask_area_ratio": 0.154,
+  "width": 1200,
+  "height": 1800
+}

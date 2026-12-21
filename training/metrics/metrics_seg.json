@@ -1,0 +1,18 @@
+{
+  "model": "deeplabv3_resnet50（COCO+VOC 21 类预训练 → 背景/person 两类微调）",
+  "test_images": 600,
+  "input_size": [
+    384,
+    384
+  ],
+  "pixel_accuracy": 0.9718,
+  "person_iou": 0.8768,
+  "person_dice": 0.9343,
+  "person_precision": 0.9402,
+  "person_recall": 0.9285,
+  "images_with_person_gt": 590,
+  "per_image_iou_mean": 0.8742,
+  "per_image_iou_std": 0.1574,
+  "inference_ms_per_image(batch8,GPU)": 21.3,
+  "note": "真值为教师模型伪掩码；教师自身 IoU 恒为 1.000（上界参考）"
+}

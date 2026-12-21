@@ -1,0 +1,16 @@
+{
+  "split": "test",
+  "images": 600,
+  "images_with_box": 590,
+  "boxes": 1743,
+  "avg_boxes_per_image": 2.9,
+  "score_mean": 0.8677,
+  "per_class": {
+    "person": 1392,
+    "backpack": 45,
+    "umbrella": 48,
+    "handbag": 187,
+    "tie": 60,
+    "suitcase": 11
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "split": "test",
+  "images": 600,
+  "with_person": 590,
+  "fg_ratio_mean": 0.216,
+  "size": 384
+}

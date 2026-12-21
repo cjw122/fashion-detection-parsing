@@ -1,0 +1,63 @@
+{
+  "model": "fasterrcnn_resnet50_fpn（COCO 预训练 → 6 类时尚头微调）",
+  "test_images": 600,
+  "mAP@0.5": 0.9217,
+  "mAP@0.5:0.95": 0.7472,
+  "prf@score0.5": {
+    "precision": 0.7434,
+    "recall": 0.9742,
+    "f1": 0.8433,
+    "tp": 1698,
+    "fp": 586,
+    "fn": 45
+  },
+  "per_class": {
+    "person": {
+      "gt_boxes": 1392,
+      "det_boxes": 3443,
+      "ap50": 0.9787,
+      "ap75": 0.9267,
+      "ap5095": 0.8528
+    },
+    "backpack": {
+      "gt_boxes": 45,
+      "det_boxes": 341,
+      "ap50": 0.8941,
+      "ap75": 0.8458,
+      "ap5095": 0.701
+    },
+    "umbrella": {
+      "gt_boxes": 48,
+      "det_boxes": 302,
+      "ap50": 0.9581,
+      "ap75": 0.869,
+      "ap5095": 0.7979
+    },
+    "handbag": {
+      "gt_boxes": 187,
+      "det_boxes": 1120,
+      "ap50": 0.939,
+      "ap75": 0.8322,
+      "ap5095": 0.7348
+    },
+    "tie": {
+      "gt_boxes": 60,
+      "det_boxes": 529,
+      "ap50": 0.9131,
+      "ap75": 0.8128,
+      "ap5095": 0.7011
+    },
+    "suitcase": {
+      "gt_boxes": 11,
+      "det_boxes": 137,
+      "ap50": 0.847,
+      "ap75": 0.7459,
+      "ap5095": 0.6956
+    }
+  },
+  "avg_dets_per_image(score>=0.05)": 9.79,
+  "mean_score(score>=0.05)": 0.4468,
+  "inference_ms_per_image(batch4,GPU)": 89.7,
+  "eval_wall_seconds": 69.9,
+  "note": "真值为教师模型伪标签；教师自身的 mAP 恒为 1.000（上界参考）"
+}

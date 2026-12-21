@@ -1,0 +1,16 @@
+{
+  "split": "train",
+  "images": 2400,
+  "images_with_box": 2368,
+  "boxes": 7543,
+  "avg_boxes_per_image": 3.14,
+  "score_mean": 0.8663,
+  "per_class": {
+    "person": 6058,
+    "backpack": 147,
+    "umbrella": 133,
+    "handbag": 842,
+    "tie": 305,
+    "suitcase": 58
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "split": "train",
+  "images": 2400,
+  "with_person": 2337,
+  "fg_ratio_mean": 0.2223,
+  "size": 384
+}
